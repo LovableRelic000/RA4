@@ -1,0 +1,10 @@
+.git/
+.gitignore
+.env
+README.md
+**/__pycache__/
+**/*.pyc
+**/node_modules/
+**/dist/
+**/venv/
+**/*.sqlite3

@@ -1,0 +1,240 @@
+/* ===================================================
+   TechStore - Frontend Styles (Manual Pages 14, 22, 37)
+   =================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* LOGIN & REGISTER */
+.login-admin,
+.register-admin {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #2a2a72;
+  background-image: linear-gradient(315deg, #2a2a72 0%, #009ffd 74%);
+
+  &__content {
+    background-color: #fff;
+    padding: 40px 45px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.35);
+
+    > h1 {
+      font-size: 30px;
+      text-align: center;
+      margin-bottom: 25px;
+      color: #1e293b;
+      font-weight: 700;
+    }
+
+    .form-links {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 14px;
+      color: #64748b;
+
+      a {
+        color: #009ffd;
+        font-weight: 600;
+        text-decoration: none;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}
+
+/* Override Semantic Components */
+.ui.form {
+  .field {
+    margin-bottom: 14px;
+
+    label {
+      font-weight: 600;
+      color: #334155;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+  }
+}
+
+.ui.input {
+  input {
+    background-color: #f1f5f9 !important;
+    border-color: #e2e8f0 !important;
+    border-radius: 10px !important;
+    padding: 12px 14px !important;
+
+    &:focus {
+      background-color: #fff !important;
+      border-color: #009ffd !important;
+      box-shadow: 0px 0px 10px 0px rgba(0, 159, 253, 0.25) !important;
+    }
+  }
+}
+
+.ui.primary.button {
+  background-color: #0098d3 !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  padding: 14px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease-in-out !important;
+
+  &:hover {
+    background-color: #0084b8 !important;
+  }
+}
+
+/* DASHBOARD STYLING */
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 30px 40px;
+
+  .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      color: #38bdf8;
+    }
+
+    .user-badge {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+
+      span {
+        color: #cbd5e1;
+        font-size: 15px;
+      }
+    }
+  }
+
+  .dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+  }
+
+  .dash-card {
+    background-color: #1e293b;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+
+    h3 {
+      color: #38bdf8;
+      font-size: 18px;
+      margin-top: 0;
+      margin-bottom: 15px;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 10px;
+    }
+
+    p {
+      color: #cbd5e1;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  }
+
+  /* 3rd Party Quote Widget */
+  .quote-widget {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border-left: 4px solid #38bdf8;
+
+    .quote-text {
+      font-size: 16px;
+      font-style: italic;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .quote-author {
+      font-size: 14px;
+      font-weight: 600;
+      color: #38bdf8;
+      text-align: right;
+    }
+
+    .quote-tag {
+      display: inline-block;
+      background: #0369a1;
+      color: #e0f2fe;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 11px;
+      text-transform: uppercase;
+      margin-top: 10px;
+    }
+  }
+
+  /* SOAP Country Widget */
+  .soap-widget {
+    border-left: 4px solid #10b981;
+
+    .country-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 15px;
+
+      img {
+        width: 48px;
+        height: auto;
+        border-radius: 4px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+      }
+
+      h4 {
+        margin: 0;
+        font-size: 20px;
+        color: #f1f5f9;
+      }
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px dashed #334155;
+      font-size: 13.5px;
+
+      .label {
+        color: #94a3b8;
+      }
+      .val {
+        color: #f8fafc;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
